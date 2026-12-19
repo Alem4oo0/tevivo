@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#49382e">
+  <meta name="description" content="Um livro de lembranças feito com carinho para Lanna Maithe.">
+  <title>Para Lanna — um livro de nós dois</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="intro" class="intro">
+    <div class="intro-paper">
+      <p class="eyebrow">uma pequena surpresa</p>
+      <div class="pressed-flower" aria-hidden="true">❀
+      </div>
+      <h1>Lanna, você quer<br>abrir uma cartinha?</h1>
+      <p class="intro-copy">Preparei uma coisa com muito carinho.<br>Mas antes preciso da sua autorização…</p>
+      <div class="game-area" id="gameArea">
+        <button id="yesButton" class="yes-button" type="button">Confirmar <span>♥</span></button>
+        <button id="noButton" class="no-button" type="button">Agora não</button>
+      </div>
+      <p id="gameMessage" class="game-message" aria-live="polite">Prometo que é rapidinho.</p>
+      <button id="gameAudioRetry" class="audio-retry" type="button" hidden>tocar a música ♪</button>
+      <p class="attempt-count" id="attemptCount">0 de 8 tentativas</p>
+      <p class="intro-signature">com carinho, sempre.</p>
+    </div>
+  </main>
+
+  <main id="bookExperience" class="experience" hidden>
+    <div class="book-topline">
+      <span class="book-label">LANNA MAITHE <i>·</i> UM LIVRO DE NÓS DOIS</span>
+      <div class="audio-control">
+        <span id="audioStatus">♪ trilha do livro</span>
+        <button id="audioToggle" type="button" aria-label="Pausar música" title="Pausar ou continuar música">Ⅱ</button>
+        <button id="audioMute" type="button" aria-label="Silenciar música" title="Silenciar ou ativar som">♫</button>
+      </div>
+    </div>
+
+    <section class="book-shell" aria-label="Livro digital de lembranças">
+      <div class="book-spine"></div>
+      <div id="spread" class="spread">
+        <!-- Spread 1 -->
+        <article class="page page-left cover-page">
+          <div class="page-inner">
+            <p class="small-caps">uma história que é nossa</p>
+            <div class="cover-photo polaroid tilt-left">
+              <img src="fotos/capa.webp" alt="O casal se beijando à noite em uma praça iluminada">
+              <span>um pedacinho de nós</span>
+            </div>
+            <p class="handwritten cover-note">para guardar pertinho.</p>
+            <span class="page-number">01</span>
+          </div>
+        </article>
+        <article class="page page-right">
+          <div class="page-inner dedication">
+            <p class="chapter-kicker">antes de começar</p>
+            <h2>Para você,<br><em>Lanna.</em></h2>
+            <div class="rule-flower">— ❀ —</div>
+            <p>Eu poderia tentar escolher uma única lembrança para resumir tudo, mas acho que seria injusto com tantas outras que vieram junto.</p>
+            <p>Então fiz este pequeno livro: para voltar ao começo, passear pelo que vivemos e deixar algumas palavras guardadas para o que ainda vem.</p>
+            <p class="handwritten">Feliz aniversário, meu bem.</p>
+            <span class="page-number">02</span>
+          </div>
+        </article>
+
+        <!-- Spread 2 -->
+        <article class="page page-left kraft-page">
+          <div class="page-inner">
+            <p class="chapter-kicker">capítulo um · o começo</p>
+            <h2>Um intervalo<br>fora do comum</h2>
+            <p>Foi na escola, em um daqueles intervalos que não aconteciam sempre, que eu te vi. Você estava rindo com um grupo de amigos e, sem saber muito bem explicar, naquele instante eu pensei que queria namorar com você.</p>
+            <p>Eu nem sabia seu nome. Então fui perguntar ao João, meu amigo. Depois comecei a te seguir e encontrei um jeito de puxar conversa: mandei uma mensagem pedindo desculpas pelas brincadeiras dele.</p>
+            <p>Era uma desculpa simples, mas acabou virando o começo de uma conversa que eu não imaginava que fosse me trazer até aqui.</p>
+            <span class="page-number">03</span>
+          </div>
+        </article>
+        <article class="page page-right">
+          <div class="page-inner photo-layout">
+            <p class="chapter-kicker">a garota do intervalo</p>
+            <div class="polaroid tilt-right medium-photo">
+              <img src="fotos/primeiros-dias-1.webp" alt="O casal junto em uma selfie dos primeiros dias">
+              <span>os primeiros registros</span>
+            </div>
+            <p class="handwritten side-note">e eu querendo saber cada vez mais de você.</p>
+            <span class="page-number">04</span>
+          </div>
+        </article>
+
+        <!-- Spread 3 -->
+        <article class="page page-left">
+          <div class="page-inner">
+            <p class="chapter-kicker">capítulo dois · nosso primeiro encontro</p>
+            <h2>Rosas, cinema<br>e um plano B</h2>
+            <p>Quando te convidei para ir ao cinema, queria que aquele dia fosse especial. Fui te buscar e levei rosas. No caminho, ainda consegui parar o carro no lugar errado — um detalhe que poderia ter sido só um pequeno desastre.</p>
+            <p>Chegando ao cinema, descobrimos que o filme que queríamos assistir não estava disponível. Nosso encontro ganhou um plano B: um filme de Natal.</p>
+            <p>E, depois, fomos ao McDonald's. Engraçado pensar que um programa que começou com um imprevisto acabou incluindo um dos nossos lugares favoritos até hoje. Foi também a primeira vez que vi sua dancinha de felicidade quando come — uma daquelas cenas simples que ficaram guardadas em mim.</p>
+            <span class="page-number">05</span>
+          </div>
+        </article>
+        <article class="page page-right kraft-page photo-layout">
+          <div class="page-inner">
+            <p class="chapter-kicker">um dia para lembrar</p>
+            <div class="polaroid tilt-left large-photo">
+              <img src="fotos/primeiros-dias-2.webp" alt="O casal registrando um momento descontraído em frente ao espelho">
+              <span>entre planos que mudam e boas companhias</span>
+            </div>
+            <p class="handwritten side-note">o melhor do encontro foi estar com você.</p>
+            <span class="page-number">06</span>
+          </div>
+        </article>
+
+        <!-- Spread 4 -->
+        <article class="page page-left kraft-page">
+          <div class="page-inner">
+            <p class="chapter-kicker">capítulo três · uma noite especial</p>
+            <h2>A chuva e<br>o primeiro beijo</h2>
+            <p>Na volta daquele encontro, já era noite e estava chovendo. Colocamos uma música e começamos a cantar juntos dentro do carro. Era só nós dois, a estrada molhada e aquela mistura boa de vergonha, alegria e vontade de prolongar o momento.</p>
+            <p>Quando te deixei em casa, você me deu um beijo de despedida. E foi assim, sem precisar de um grande cenário, que aconteceu o nosso primeiro beijo.</p>
+            <p>Tem lembrança que fica marcada não pelo tamanho do acontecimento, mas pelo que muda dentro da gente. Essa é uma delas.</p>
+            <span class="page-number">07</span>
+          </div>
+        </article>
+        <article class="page page-right">
+          <div class="page-inner photo-layout">
+            <p class="chapter-kicker">a lembrança que ganhou lugar especial</p>
+            <div class="polaroid tilt-right large-photo">
+              <img src="fotos/primeiros-dias-3.webp" alt="Um beijo carinhoso entre o casal">
+              <span>nosso primeiro beijo</span>
+            </div>
+            <p class="handwritten side-note">ainda gosto de voltar a essa noite.</p>
+            <span class="page-number">08</span>
+          </div>
+        </article>
+
+        <!-- Spread 5 -->
+        <article class="page page-left">
+          <div class="page-inner">
+            <p class="chapter-kicker">capítulo quatro · dia de chuva</p>
+            <h2>Sem roteiro,<br>com você</h2>
+            <p>Em outro dia, estávamos caminhando quando a chuva começou. Em vez de transformar aquilo em um problema, seguimos e voltamos completamente ensopados.</p>
+            <p>Não foi um passeio planejado nem um daqueles dias em que tudo acontece como deveria. Mas a gente se divertiu muito — e é justamente isso que eu gosto nessa lembrança.</p>
+            <p>Ela me lembra que nem todo momento bom precisa ser organizado. Às vezes, basta estar ao lado da pessoa certa e deixar o dia acontecer.</p>
+            <span class="page-number">09</span>
+          </div>
+        </article>
+        <article class="page page-right kraft-page">
+          <div class="page-inner rain-note-page">
+            <p class="chapter-kicker">o dia em que a chuva virou lembrança</p>
+            <figure class="polaroid tilt-right rain-photo">
+              <img src="fotos/dia-da-chuva.webp" alt="O casal junto, sorrindo e fazendo poses diante do espelho em um dia descontraído">
+              <figcaption>ensopados, mas felizes.</figcaption>
+            </figure>
+            <div class="rain-quote">“Nem todo dia especial<br>precisa de um plano.”</div>
+            <p class="handwritten">alguns ficam guardados na memória — e na gente.</p>
+            <span class="page-number">10</span>
+          </div>
+        </article>
+
+        <!-- Spread 6 -->
+        <article class="page page-left kraft-page">
+          <div class="page-inner">
+            <p class="chapter-kicker">capítulo cinco · você</p>
+            <h2>O que eu amo<br>em você</h2>
+            <p>Eu amo o seu sorriso — esse jeito tão seu de aparecer e deixar o momento mais leve. Amo a sua bondade, que diz muito sobre a pessoa que você é, e a paciência que você tem, inclusive nos dias em que as coisas não saem como a gente espera.</p>
+            <p>Também amo o seu carinho. Nos detalhes, na forma como você se aproxima e no jeito como faz a presença virar aconchego.</p>
+            <p>Não é uma lista para tentar explicar tudo. É só um jeito de te lembrar de algumas das muitas coisas que fazem você ser tão especial para mim.</p>
+            <span class="page-number">11</span>
+          </div>
+        </article>
+        <article class="page page-right">
+          <div class="page-inner photo-layout">
+            <p class="chapter-kicker">meu lugar favorito é ao seu lado</p>
+            <div class="polaroid tilt-right medium-photo">
+              <img src="fotos/momentos-1.webp" alt="O casal junto em uma foto ao ar livre">
+              <span>do jeitinho que eu gosto</span>
+            </div>
+            <div class="pressed-leaf" aria-hidden="true">❧</div>
+            <p class="handwritten side-note">seu sorriso, sua bondade, sua paciência e seu carinho.</p>
+            <span class="page-number">12</span>
+          </div>
+        </article>
+
+        <!-- Spread 7 -->
+        <article class="page page-left">
+          <div class="page-inner photo-layout album-page">
+            <p class="chapter-kicker">alguns pedaços do nosso caminho</p>
+            <h2>Nosso pequeno<br>álbum</h2>
+            <div class="album-grid">
+              <figure class="polaroid mini tilt-left"><img src="fotos/momentos-2.webp" alt="O casal em uma selfie divertida"><figcaption>nossas caretas</figcaption></figure>
+              <figure class="polaroid mini tilt-right"><img src="fotos/momentos-3.webp" alt="O casal abraçado em frente ao espelho"><figcaption>mais um dia comum</figcaption></figure>
+            </div>
+            <p class="handwritten">e ainda tem tanta coisa para fotografar.</p>
+            <span class="page-number">13</span>
+          </div>
+        </article>
+        <article class="page page-right kraft-page photo-layout">
+          <div class="page-inner">
+            <p class="chapter-kicker">também tem espaço para quem chegou junto</p>
+            <div class="polaroid tilt-left medium-photo">
+              <img src="fotos/momentos-4.webp" alt="O casal com seu cachorro">
+              <span>um carinho a mais na foto</span>
+            </div>
+            <p class="handwritten side-note">nossas lembranças também têm companhia.</p>
+            <span class="page-number">14</span>
+          </div>
+        </article>
+
+        <!-- Spread 8 -->
+        <article class="page page-left kraft-page">
+          <div class="page-inner">
+            <p class="chapter-kicker">capítulo seis · o que ainda vem</p>
+            <h2>Um mundo<br>para conhecer</h2>
+            <p>Quando penso no futuro, imagino a gente viajando pelo mundo, conhecendo lugares, experimentando comidas diferentes e colecionando histórias que um dia vão virar assunto nas nossas conversas.</p>
+            <p>Também imagino a família que queremos construir. Até já temos alguns nomes rondando os nossos planos: Helena, Sebastião e Antony. Ainda bem que escolher nomes é mais fácil quando a gente pode imaginar tudo com calma — porque, pelo visto, a lista já começou.</p>
+            <p>Não sei exatamente como cada capítulo vai ser, mas gosto de pensar que ainda temos muitos para escrever juntos.</p>
+            <span class="page-number">15</span>
+          </div>
+        </article>
+        <article class="page page-right">
+          <div class="page-inner future-page">
+            <p class="chapter-kicker">uma ideia de futuro</p>
+            <div class="orbit-note">
+              <span>viajar</span><i>✳</i><span>descobrir</span>
+              <b>construir<br>uma família</b>
+              <span>rir muito</span><i>✳</i><span>voltar para casa</span>
+            </div>
+            <p class="handwritten">Helena · Sebastião · Antony</p>
+            <span class="page-number">16</span>
+          </div>
+        </article>
+
+        <!-- Spread 9 -->
+        <article class="page page-left">
+          <div class="page-inner">
+            <p class="chapter-kicker">capítulo sete · para guardar</p>
+            <h2>Uma carta<br>para o seu dia</h2>
+            <p>Lanna, feliz aniversário. Queria que este presente fosse mais do que um conjunto de fotos: queria que ele guardasse um pouco do que sinto quando lembro de nós.</p>
+            <p>Quando volto ao começo, lembro daquele intervalo na escola, da mensagem que abriu espaço para a nossa conversa, das rosas, do cinema que mudou de plano, do McDonald's e daquela noite chuvosa. Lembro também dos dias sem roteiro, das brincadeiras e de tantos momentos simples que ganharam importância porque foram vividos com você.</p>
+            <p>Hoje, eu agradeço por tudo isso e por ter você caminhando ao meu lado. Gosto da nossa história como ela é: feita de planos, imprevistos, risadas e carinho.</p>
+            <span class="page-number">17</span>
+          </div>
+        </article>
+        <article class="page page-right kraft-page">
+          <div class="page-inner letter-page">
+            <p>Quero continuar conhecendo o mundo com você e construindo, com calma, tudo aquilo que a gente sonha. Que venham novas fotografias, novos lugares, novas músicas no carro e muitas outras lembranças que ainda nem sabemos que serão importantes.</p>
+            <p>Espero que, ao folhear estas páginas, você consiga sentir o carinho com que cada uma foi pensada. Este livro termina aqui, mas a nossa história continua fora dele — nos dias comuns e nos dias extraordinários.</p>
+            <p class="handwritten signature">Com todo o meu carinho,<br>de quem ama viver essa história com você. ♥</p>
+            <div class="end-flower">❀</div>
+            <span class="page-number">18</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <nav class="book-nav" aria-label="Navegação do livro">
+      <button id="prevPage" type="button" disabled>← <span>voltar</span></button>
+      <span id="pageIndicator">1 — 9</span>
+      <button id="nextPage" type="button"><span>próxima</span> →</button>
+    </nav>
+    <p class="keyboard-hint">Você também pode usar as setas do teclado ou deslizar as páginas.</p>
+  </main>
+
+  <audio id="gameMusic" src="assets/musica-brincadeira.mp3" preload="auto"></audio>
+  <audio id="bookMusic" src="assets/musica-livro.mp3" preload="auto" loop></audio>
+  <script src="js/script.js"></script>
+</body>
+</html>
